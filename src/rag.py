@@ -221,16 +221,23 @@ def _content_tokens(text: str) -> set[str]:
 
 def _strip_boilerplate_lines(doc: str) -> str:
     """Keep substantive policy body sentences and drop generic handbook boilerplate."""
+    # Remove any Operational Compliance Note footer block (and partial wrapped tail).
+    cleaned_doc = re.sub(
+        r"Operational Compliance Note\s*\(Ref-[^)]+\):.*$",
+        "",
+        doc,
+        flags=re.I | re.S,
+    )
     section_headers: list[str] = []
     body_lines: list[str] = []
-    for line in doc.splitlines():
+    for line in cleaned_doc.splitlines():
         stripped = line.strip()
         if not stripped or stripped.startswith("[Page "):
             continue
         lower = stripped.lower()
         if re.match(r"^(1\. overview of|2\. standard procedural guidelines|3\. archival & verification notes)", lower):
             continue
-        if re.match(r"^(operational compliance note \(ref-|chapter \d+\s*\|\s*module)", lower):
+        if re.match(r"^chapter \d+\s*\|\s*module", lower):
             continue
         if re.match(r"^section\s+\d+\.\d+:", lower):
             section_headers.append(stripped)
@@ -245,6 +252,11 @@ def _strip_boilerplate_lines(doc: str) -> str:
         for s in sentences
         if s.strip() and not any(marker in s.lower() for marker in _BOILERPLATE_MARKERS)
     ]
+    # Drop incomplete trailing fragments without terminal punctuation that match boilerplate prefixes.
+    if kept_sentences and not kept_sentences[-1].endswith((".", "!", "?", ")")):
+        tail_lower = kept_sentences[-1].lower()
+        if any(tail_lower in marker or marker.startswith(tail_lower) for marker in _BOILERPLATE_MARKERS):
+            kept_sentences.pop()
     body_text = " ".join(kept_sentences).strip()
     if not body_text:
         return ""

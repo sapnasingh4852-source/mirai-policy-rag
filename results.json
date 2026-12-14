@@ -1,31 +1,38 @@
 [
   {
     "id": "Q1",
-    "question": "What exact service-credit percentage is owed to enterprise customers if monthly cluster uptime falls to 99.2%?",
-    "answer": "[not found]",
-    "sources": []
+    "question": "I have 72% attendance this semester. How many attendance marks will I receive, and am I eligible to appear for the final examination?",
+    "answer": "Attendance carries a mandatory 10% weightage across all courses offered at Mirai School of Technology. Marks for the attendance component are awarded strictly according to the following tier table: - 90% and above: 10 marks - 80% to 89.99%: 8 marks - 75% to 79.99%: 6 marks - 60% to 74.99%: 4 marks - Below 60%: 0 marks DEBARMENT POLICY & FINAL EXAM ELIGIBILITY: Every student must maintain a minimum of 75% attendance to be eligible to sit for the End-Semester Final Examination. A student with 72% attendance receives 4 marks in the attendance evaluation tier, but because 72% is below the mandatory 75% eligibility threshold, the student is strictly DEBARRED (not eligible) from appearing in the Final Exam for that subject unless condoned via an approved medical exemption buffer (up to 15%).",
+    "sources": [
+      "Page 7 (page_7_chunk_1)",
+      "Page 7 (page_7_chunk_2)"
+    ]
   },
   {
     "id": "Q2",
-    "question": "When error code ERR_PG_REPLICA_LAG is triggered, what is the maximum replication-lag threshold, in seconds, before automatic failover begins?",
-    "answer": "[not found]",
-    "sources": []
+    "question": "Within how many days after recovery must a student submit supporting documents for Medical Leave? What happens if the documents are submitted after this period?",
+    "answer": "All supporting documents for Medical Leave (registered medical practitioner certificate, prescription, and discharge summary) must be submitted to the Campus Manager within 7 days of recovery (counted from the last day of illness or treatment). CONSEQUENCES OF LATE SUBMISSION: Requests submitted after the 7-day window will NOT be accepted under any circumstances. The absence will be treated as a regular unauthorized absence and will count against the student\u2019s attendance percentage with zero relaxation granted, even if the illness was genuine.",
+    "sources": [
+      "Page 24 (page_24_chunk_1)"
+    ]
   },
   {
     "id": "Q3",
-    "question": "What is TitanCloud's current stock ticker price on the NASDAQ exchange?",
+    "question": "What is the monthly subscription fee for using the campus swimming pool and indoor squash court?",
     "answer": "[not found]",
     "sources": []
   },
   {
     "id": "Q4",
-    "question": "How many minutes does the L1 On-Call Engineer have to acknowledge a Severity-1 (P0) alert before it is escalated to the VP of Infrastructure?",
-    "answer": "[not found]",
-    "sources": []
+    "question": "What minimum percentage of batch-student support is required to propose a new student club, and which authority reviews the proposal first?",
+    "answer": "Students interested in establishing a new student club must first demonstrate verifiable support from at least 40% of the total batch students. Once the 40% batch signature threshold is met, the formal proposal and budget must be submitted to the designated Faculty Coordinator for initial review and feasibility approval before the Faculty Coordinator forwards it to Management. Students must never bypass the Faculty Coordinator to approach Management directly.",
+    "sources": [
+      "Page 38 (page_38_chunk_1)"
+    ]
   },
   {
     "id": "Q5",
-    "question": "What is the approved procedure for replacing a cracked screen on a company-issued iPhone 15?",
+    "question": "What is the default WPA2 password for the Mirai_Student_5G campus Wi-Fi network?",
     "answer": "[not found]",
     "sources": []
   }

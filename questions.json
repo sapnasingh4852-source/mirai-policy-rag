@@ -1,22 +1,22 @@
 [
   {
     "id": "Q1",
-    "question": "What exact service-credit percentage is owed to enterprise customers if monthly cluster uptime falls to 99.2%?"
+    "question": "I have 72% attendance this semester. How many attendance marks will I receive, and am I eligible to appear for the final examination?"
   },
   {
     "id": "Q2",
-    "question": "When error code ERR_PG_REPLICA_LAG is triggered, what is the maximum replication-lag threshold, in seconds, before automatic failover begins?"
+    "question": "Within how many days after recovery must a student submit supporting documents for Medical Leave? What happens if the documents are submitted after this period?"
   },
   {
     "id": "Q3",
-    "question": "What is TitanCloud's current stock ticker price on the NASDAQ exchange?"
+    "question": "What is the monthly subscription fee for using the campus swimming pool and indoor squash court?"
   },
   {
     "id": "Q4",
-    "question": "How many minutes does the L1 On-Call Engineer have to acknowledge a Severity-1 (P0) alert before it is escalated to the VP of Infrastructure?"
+    "question": "What minimum percentage of batch-student support is required to propose a new student club, and which authority reviews the proposal first?"
   },
   {
     "id": "Q5",
-    "question": "What is the approved procedure for replacing a cracked screen on a company-issued iPhone 15?"
+    "question": "What is the default WPA2 password for the Mirai_Student_5G campus Wi-Fi network?"
   }
 ]
